@@ -1,4 +1,4 @@
-# _**Introduction to Team 12**_ 
+# _**Introduction to Team 1**_ 
  
 |SR.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO| 
 |-----|----|------|-------|-------|-----| 
