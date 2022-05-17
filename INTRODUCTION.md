@@ -3,5 +3,5 @@
 |SR.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO| 
 |-----|----|------|-------|-------|-----| 
 |1.|Prajwal Kamble |Electonics and Communication|Cricket,Reading books|Belagavi|![c7af2df5-9e89-47c6-8608-2dfbae46bc0e](https://user-images.githubusercontent.com/105493299/168832427-467ef200-4518-4716-99fc-9784fac2813a.jpeg)||
-|2.|Rutik Roshan | Biomedical |Gardening and badminton|Bangalore|![0bfe5056-6f4b-4ba6-aba8-52bd8b715654](https://user-images.githubusercontent.com/105493299/168833158-4f5775b7-062c-4d65-af5e-3c4e752ddbd7.jpeg)|
+|2.|Ruthik Roshan S| Biomedical |Gardening and badminton|Bangalore|![0bfe5056-6f4b-4ba6-aba8-52bd8b715654](https://user-images.githubusercontent.com/105493299/168833158-4f5775b7-062c-4d65-af5e-3c4e752ddbd7.jpeg)|
 
