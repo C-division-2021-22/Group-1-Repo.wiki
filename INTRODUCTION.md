@@ -6,3 +6,5 @@
 |2.|Ruthik Roshan S| Biomedical |Gardening and Badminton|Bangalore|![0bfe5056-6f4b-4ba6-aba8-52bd8b715654](https://user-images.githubusercontent.com/105493299/168833158-4f5775b7-062c-4d65-af5e-3c4e752ddbd7.jpeg)|
 |3.|Anisha.S.K|Electrical and electronics|Drawing and cooking|Gokak|
 
+
+
