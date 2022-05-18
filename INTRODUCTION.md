@@ -1,6 +1,6 @@
-# **Introduction to Team 1** 
+# **Introduction to our Team** 
  
-|**SR.NO**|**NAME**|**BRANCH**|**HOBBIES**|**ADDRESS**|**PHOTO**| 
+|_**SR.NO**_|_**NAME**_|_**BRANCH**_|_**HOBBIES**_|_**ADDRESS**_|_**PHOTO**_| 
 |-----|----|------|-------|-------|-----| 
 |_1._|_Prajwal Kamble_|_Electonics and Communication_|_Cricket,Reading books_|_Belagavi_|![c7af2df5-9e89-47c6-8608-2dfbae46bc0e](https://user-images.githubusercontent.com/105493299/168832427-467ef200-4518-4716-99fc-9784fac2813a.jpeg)||
 |_2._|_Ruthik Roshan S_|_Biomedical_|_Gardening and Badminton_|_Bangalore_|![1](https://user-images.githubusercontent.com/105492838/168954971-e58d67e0-9f10-42bb-aa17-2baa230bd74c.jpeg)|
