@@ -1,0 +1,25 @@
+# Need Statement
+A hotel needs spices mixing/barbeque spice mixing machine so that it can reduce the time and manual effort.
+## 1.1 Question and Answers
+|SI.No.|Questions|Answers|Objective/Function/Constraint|
+|------|---------|-------|-----------------------------|
+|1.|What should be the size of the machine?|6 cubic feet|Constraint|
+|2.|What capacity should the machine dispence the spices?|3 kg at a time|Objective|
+|3.|Should the machine have a timer in it?|Yes,it must notify when the mixture is complete|Function|
+|4.|Should the machine have an backup power supply to it?|Yes,it should have an backup battery|Function|
+|5.|How many spices should the machine mix?|It should mix 4 to 5 spices|Function|
+|6.|What is the budget of the machine?|The budget is 3000Rs|Constraint|
+|7.|How much should the machine weigh?|The machine should be light as possible|Constraint|
+|8.|Should the machine be waterproof?|Yes,it needs to be water proof|Constraint|
+|9.|Should the machine dispence the finished product automaticaly or manually?|It should dispence it automaticaly|Objective|
+|10.|Should the machine have seperate compartments for wet and dry mixtures?|Yes,it should|Function|
+|11.|Should the machine be fixed or portable?|The machine can be portable|Objective|
+|12.|Should the machine have any design on it?|Yes,i want a blue colored machine|Constraint|
+|13.|What is the time limit for the completion of the machine?|within 3 months|Constraint|
+|14.|Should the machine have any solor supply to it?|Yes,if necessary|Function|
+|15.|Is the machine placed indoors or outdoors?|The machine is placed indoors|Constraint|
+|16.|Do you want the machine be operational by mobile?|Yes,if you can add that feature|Function|
+|17.|Should the machine have an grinder in it?|No,it doesnt'n need one|Constraint|
+|18.|Should the machine have an emergency stop option?|Yes,it needs to|Function|
+|19.|Should the machine be user friendly?|Yes,it should be|Objective|
+|20.|Should the machine have an open top or a sealed top?|It needs to have an open top|Objective|
