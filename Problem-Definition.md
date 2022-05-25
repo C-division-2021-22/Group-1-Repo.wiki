@@ -30,6 +30,19 @@ Step 1:Prepare a list of design objectives
 |1.|The machine should be automatic|
 |2.|The machiune should ne portable|
 |3.|The machine should be user friendly|
-|4.|It should be blue in colour|
-|5.|The machine should have an open top|
-## 1.3 
+|4.|The machine should have an open top|
+## 1.3 Identify Constraints
+Step 2:Prepare a list of design constraints
+|SI.NO.|Constraints|
+|------|-----------|
+|1.|Machine should weigh less|
+|2.|Dimensions 1.5 cubic feet|
+|3.|Should mix multiple spices|
+|4.|The cost must be less than 3000Rs|
+|5.|It should mix 3kg at a time|
+|6.|It should be water proof|
+|7.|It should be blue in colour|
+|8.|The machine should be completed before 3 months|
+|9.|The machine should be placeable indoors|
+|10.|A grinder is not required|
+|11.|A solar power supply is not required|
