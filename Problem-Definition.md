@@ -1,5 +1,5 @@
 # Need Statement
-A hotel needs spices mixing/barbeque spice mixing machine so that it can reduce the time and manual effort.
+_A hotel needs spices mixing/barbeque spice mixing machine so that it can reduce the time and manual effort._
 ## 1.1 Question and Answers
 |SI.No.|Questions|Answers|Objective/Function/Constraint|
 |------|---------|-------|-----------------------------|
@@ -24,7 +24,7 @@ A hotel needs spices mixing/barbeque spice mixing machine so that it can reduce 
 |19.|Should the machine be user friendly?|Yes,it should be|Objective|
 |20.|Should the machine have an open top or a sealed top?|It needs to have an open top|Objective|
 ## 1.2 Identifying Client's Objective
-Step 1:Prepare a list of design objectives
+_Step 1:Prepare a list of design objectives_
 |SI.NO.|Objectives|
 |------|----------|
 |1.|The machine should be automatic|
@@ -32,9 +32,9 @@ Step 1:Prepare a list of design objectives
 |3.|The machine should be user friendly|
 |4.|The machine should have an open top|
 ### Problem definition version 1.1:-
-Design a automatic spice mixing machine ,which should be capable of mixing multiple spices,it should be portable ,user friendly and should have an open top.
+_Design a automatic spice mixing machine, which should be capable of mixing multiple spices, it should be portable, user friendly and should have an open top._
 ## 1.3 Identify Constraints
-Step 2:Prepare a list of design constraints
+_Step 2:Prepare a list of design constraints_
 |SI.NO.|Constraints|
 |------|-----------|
 |1.|Machine should weigh less|
@@ -49,9 +49,9 @@ Step 2:Prepare a list of design constraints
 |10.|A grinder is not required|
 |11.|A solar power supply is not required|
 ### Problem definition version 1.2:-
-Design an automatic mixing machine which should not exceed the volume of 1.5 cubic feet,and should be light as posible.It should be capable of mixing mutiple spices at a time ,with an mixing capacity of 3 kg.The budget of build must not exceed 3000Rs.The machine should be water proof,colored blue and be placeable indoors.The machine should be completed before 3 months.   
-## Establish Functions
-Step 3:Prepare a list of design functions
+_Design an automatic mixing machine which should not exceed the volume of 1.5 cubic feet, and should be light as posible. It should be capable of mixing mutiple spices at a time, with an mixing capacity of 3 kg. The budget of build must not exceed 3000Rs. The machine should be water proof, colored blue and be placeable indoors. The machine should be completed before 3 months._
+## 1.4 Establish Functions
+_Step 3:Prepare a list of design functions_
 |SI.NO.|Fuctions|
 |------|--------|
 |1.|It should indicate that the mixture is complete|
@@ -60,4 +60,4 @@ Step 3:Prepare a list of design functions
 |4.|It should be operational through a mobile|
 |5.|It should have an emergency stop option|
 ### Problem definition version 1.3:-
-Design an automatic mixing machine which should indicate or notify the user when the process or mixture is complete.It should have an backup power supply to it,and be capable of mixing both wet and dry mixtures.The machine must be operational through a mobile and have an emergency stop option if any malfunction or misfunction.
+_Design an automatic mixing machine which should indicate or notify the user when the process or mixture is complete. It should have an backup power supply to it, and be capable of mixing both wet and dry mixtures. The machine must be operational through a mobile and have an emergency stop option if any malfunction or misfunction._
