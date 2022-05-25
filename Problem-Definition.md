@@ -46,3 +46,12 @@ Step 2:Prepare a list of design constraints
 |9.|The machine should be placeable indoors|
 |10.|A grinder is not required|
 |11.|A solar power supply is not required|
+## Establish Functions
+Step 3:Prepare a list of design functions
+|SI.NO.|Fuctions|
+|------|--------|
+|1.|It should indicate that the mixture is complete|
+|2.|It should have an backup power supply to it|
+|3.|It should be capable of mixing both wet and dry mixtures|
+|4.|It should be operational through a mobile|
+|5.|It should have an emergency stop option|
