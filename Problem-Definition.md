@@ -1,5 +1,5 @@
 # Need Statement
-_A hotel needs spices mixing/barbeque spice mixing machine so that it can reduce the time and manual effort._
+_A hotel needs a spice mixing/barbeque spice mixing machine so that it can reduce the time and manual effort._
 ## 1.1 Question and Answers
 |SI.No.|Questions|Answers|Objective/Function/Constraint|
 |------|---------|-------|-----------------------------|
