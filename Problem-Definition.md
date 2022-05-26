@@ -28,7 +28,7 @@ _Step 1:Prepare a list of design objectives_
 |SI.NO.|Objectives|
 |------|----------|
 |1.|The machine should be automatic|
-|2.|The machiune should ne portable|
+|2.|The machine should be portable|
 |3.|The machine should be user friendly|
 |4.|The machine should have an open top|
 ### Problem definition version 1.1:-
