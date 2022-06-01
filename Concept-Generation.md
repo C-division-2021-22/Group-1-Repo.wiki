@@ -1,0 +1,15 @@
+# 2.1 Function Tree
+![Screenshot 2022-06-01 093342](https://user-images.githubusercontent.com/105492838/171325268-5da5662c-b106-46ff-a0c6-7de6a0a5c3d8.png)
+# 2.2 Establishing Means –Morphological Chart
+|**SL.No.**|**Function**|**Means 1**|**Means 2**|**Means 3**|**Means 4**|
+|------|--------|-------|-------|-------|-------|
+|1.|Sensors|IR sensor|Proximity sensor|Weight sensor|Temperature sensor|
+|2.|Weighing machine|Crane scale|Digital hanging|Spring scale|Electronic crane scale|
+|3.|External Material|Stainless steel|Aluminium|Cast iron|Thermoplastic|
+|4.|Screen|LED|TFT|OLED|AMOLED|
+|5.|Indicator|Buzzer|LED light|Speaker|LCD screen|
+|6.|Backup Batteries|Nickel-Cadmium|Lead-acid|Lithium ion|Methanol oxygen fuel cell|
+|7.|Container|Dry storage|Flat container|Opentop container|Glass container|
+|8.|Motors|DC motor|Ac motor|Stepper motor|Servo motor|
+|9.|Mixing Blades|Helical agitator|Anchor agitator|Ribbon blade|Paddle blades|
+
