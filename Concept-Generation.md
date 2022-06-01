@@ -3,7 +3,7 @@
 # 2.2 Establishing Means –Morphological Chart
 |**SL.No.**|**Function**|**Means 1**|**Means 2**|**Means 3**|**Means 4**|
 |------|--------|-------|-------|-------|-------|
-|1.|Sensors|IR sensor|Proximity sensor|Weight sensor|Temperature sensor|
+|1.|Sensors|IR sensor![2](https://user-images.githubusercontent.com/105492838/171331998-86ba1ee9-8536-451e-9e31-743f376338dd.jpg)|Proximity sensor|Weight sensor|Temperature sensor|
 |2.|Weighing machine|Crane scale|Digital hanging|Spring scale|Electronic crane scale|
 |3.|External Material|Stainless steel|Aluminium|Cast iron|Thermoplastic|
 |4.|Screen|LED|TFT|OLED|AMOLED|
